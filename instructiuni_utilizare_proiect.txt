@@ -1,0 +1,6 @@
+a se schimba directorul in cel cu proiectul, aici tu scrii comanda cu cd proiect-pi...
+a se rula in terminal :
+pip install -r requirements.txt
+a se compila script de backend
+in terminal se ruleaza
+streamlit run frontend.py

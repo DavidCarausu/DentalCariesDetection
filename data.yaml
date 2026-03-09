@@ -1,0 +1,9 @@
+path: D:/Facultate/piP
+train: images/train
+val: images/val
+
+names:
+  0: Tooth
+  1: Caries
+  2: Cavity
+  3: Crack

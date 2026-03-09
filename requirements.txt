@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+requests
+ultralytics
+pillow
+python-multipart
+numpy
